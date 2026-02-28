@@ -1,5 +1,6 @@
 import random
 import re
+import sys
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
@@ -7,12 +8,13 @@ from tkinter import filedialog, messagebox, ttk
 # ---------------------------
 # Configuration
 # ---------------------------
-DATA_DIR = Path("data")
+APP_DIR = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
+DATA_DIR = APP_DIR / "data"
 FLASHCARDS_FILE = DATA_DIR / "flashcards.txt"
 SETTINGS_FILE = DATA_DIR / "settings.txt"
 SAVED_BG_FILE = DATA_DIR / "saved_setting.txt"
 MARKED_FILE = DATA_DIR / "marked_flashcards.txt"
-ICON_FILE = Path("images") / "favicon.ico"
+ICON_FILE = APP_DIR / "images" / "favicon.ico"
 
 DEFAULT_BG = "#f5f5ff"
 

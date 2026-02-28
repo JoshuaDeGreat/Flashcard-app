@@ -3,7 +3,7 @@
 A modern desktop flashcard app built with Python + Tkinter for Lithuanian to English learning.
 
 ## Release
-- Current release: `v1.0.0`
+- Current release: `v1.0.1`
 - Download source from the GitHub Releases page:
   `https://github.com/JoshuaDeGreat/Flashcard-app/releases`
 

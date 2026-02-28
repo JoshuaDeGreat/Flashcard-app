@@ -15,3 +15,8 @@ Thumbs.db
 
 # Local test/runtime artifacts
 *.log
+
+# Build artifacts
+build/
+dist/
+*.spec
