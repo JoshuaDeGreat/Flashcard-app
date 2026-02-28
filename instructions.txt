@@ -1,0 +1,43 @@
+Flashcard Game Instructions
+
+This script implements a flashcard game that helps you learn words and their translations in a foreign language. By editing the 'flashcards.txt' file, you can customize the words and translations used in the game.
+
+How to Use:
+
+1. Open the 'flashcards.txt' File:
+   - Locate and open the 'flashcards.txt' file in the 'data' folder of the script directory using a text editor (e.g., Notepad, Sublime Text).
+
+2. Add New Flashcards:
+   - To add new flashcards, follow this format for each flashcard:
+   
+     Language1: "Word in Language1"
+     Language2: "Corresponding word in Language2"
+     
+     Example:
+     English: "House"
+     Spanish: "Casa"
+   
+   - Each flashcard consists of two lines: the first line contains the word in Language1, and the second line contains its corresponding translation in Language2.
+   - Separate the language and word with a colon ':' and enclose the word in double quotation marks.
+
+3. Save the File:
+   - After adding or editing flashcards, save the 'flashcards.txt' file.
+
+4. Running the Script:
+   - Run the script by executing the Python file. The flashcard game window will open.
+
+5. Playing the Game:
+   - Click the "Play" button to display a random flashcard's word in Language1.
+   - To reveal the translation in Language2, click the "Reveal" button.
+   - Click the "Hide" button to hide the translation again.
+   - Click the "Play" button again to display a new random flashcard.
+
+6. Exiting the Game:
+   - Close the flashcard game window to exit the game.
+
+Tips:
+- You can add as many flashcards as you like to the 'flashcards.txt' file.
+- Make sure to maintain the format with one flashcard per set of two lines and using the colon ':' to separate languages and translations.
+- To remove a flashcard, simply delete the corresponding set of two lines in the 'flashcards.txt' file.
+
+Enjoy learning and practicing your vocabulary with the flashcard game!

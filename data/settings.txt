@@ -1,0 +1,10 @@
+Light Gray|#f0f0f0
+Off-White|#f8f8f8
+Light Blue|#e0f0ff
+Light Beige|#faf3e0
+Pale Green|#eafaea
+Lavender|#f5f5ff
+Muted Pink|#ffe0e0
+Muted Peach|#ffe6cc
+Muted Mint|#e0ffeb
+Dark Mode|#333333

@@ -1,0 +1,4 @@
+Lithuanian: "Miestas"
+English: "City"
+Lithuanian: "Stalas"
+English: "Table"
