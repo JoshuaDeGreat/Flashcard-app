@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashcard-app"
+version = "1.0.0"
+description = "Modern desktop flashcard app for Lithuanian to English practice"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [
+  { name = "Joshua" }
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/JoshuaDeGreat/Flashcard-app"
+Repository = "https://github.com/JoshuaDeGreat/Flashcard-app"

@@ -2,6 +2,11 @@
 
 A modern desktop flashcard app built with Python + Tkinter for Lithuanian to English learning.
 
+## Release
+- Current release: `v1.0.0`
+- Download source from the GitHub Releases page:
+  `https://github.com/JoshuaDeGreat/Flashcard-app/releases`
+
 ## Features
 - Clean, modern UI with keyboard shortcuts
 - Random flashcard practice with reveal/hide answers
@@ -34,6 +39,9 @@ python main.py
 - `data/marked_flashcards.txt` - persisted marked cards
 - `data/settings.txt` - available background options
 - `data/saved_setting.txt` - last selected background color
+
+## License
+MIT (see `LICENSE`)
 
 ## Shortcuts
 - `Space` - new card
